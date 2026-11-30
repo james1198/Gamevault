@@ -49,8 +49,6 @@ function Button({ title, onPress, type = 'primary' }) {
     <Animated.View style={{ transform: [{ scale }] }}>
       <Pressable
         onPress={onPress}
-        onPressIn={() => animateButton(0.95)}
-        onPressOut={() => animateButton(1)}
         style={[styles.button, styles[type]]}
       >
         <Text style={styles.buttonText}>{title}</Text>
