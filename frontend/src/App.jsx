@@ -43,14 +43,6 @@ if  (Platform.OS !== 'web') {
 function Button({ title, onPress, type = 'primary' }) {
   const scale = useRef(new Animated.Value(1)).current
 
-  function animatedButton(vaule) {
-    Animated.spring(scale, {
-      toValue: value,
-      friction: 5,
-      tension: 150,
-      useNativeDriver: Platform.OS !== 'web'
-    }).start()
-  }
 
 
   return (
@@ -531,7 +523,6 @@ if (stores.length === 0) {
             placeholder="Genre" />
           <Field value={platform} onChangeText={setPlatform}
             placeholder="Platform" />
-
           <Button title="Add Game" onPress={addGame} />
         </View>
 
